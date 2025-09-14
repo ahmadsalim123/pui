@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "201058161059",
+    "firebase_url": "https://pui26-bbbbd-default-rtdb.firebaseio.com",
+    "project_id": "pui26-bbbbd",
+    "storage_bucket": "pui26-bbbbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:201058161059:android:67fdd1624f4ba292ba8a16",
+        "android_client_info": {
+          "package_name": "com.example.admin_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB776X-bkmjfNEUJ4e9gzDAP6npxi5KXl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:201058161059:android:e4d860148205bb23ba8a16",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB776X-bkmjfNEUJ4e9gzDAP6npxi5KXl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:201058161059:android:10c1db289fe2b922ba8a16",
+        "android_client_info": {
+          "package_name": "com.example.pui_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB776X-bkmjfNEUJ4e9gzDAP6npxi5KXl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
